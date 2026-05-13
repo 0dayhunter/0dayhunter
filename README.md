@@ -11,21 +11,6 @@
 </p> -->
 
 
-<br/>
-  <h2 align="center">⚡ Current Stats ⚡</h2>
-<br>
-<div align=center>
-  <img width=390 src="https://streak-stats.demolab.com/?user=0dayhunter&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=0dayhunter&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0dayhunter&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
-
-  <br/>
-
-<br/><br/>
-
-
-
 ## Hey there 👋,
 I love to learn about building and finding security flaws in Web and Mobile Applications.Cloud Infra is also a great area where I'm currently understanding how things work and how security issues can arise if not handled proprely.I also do bug bounties sometimes which helps to test real world systems and applications on how they are designed & built and produce serious impactful issues. I have been also doing CTF's with my team. SecureCrew
 
