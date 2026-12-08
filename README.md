@@ -1,59 +1,135 @@
-<h2 align="center">Leetcode Info<h2>  
-<p align="center">
-  <a href="" target="_blank"><img align="center" src="https://leetcode.com/static/images/badges/2024/gif/2024-02.gif" alt="jyot" height="200" width="200" /></a>
-  <a href="" target="_blank"><img align="center" src="https://leetcode.com/static/images/badges/2024/gif/2024-03.gif" alt="jyot" height="200" width="200" /></a>
-  <a href="" target="_blank"><img align="center" src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" alt="jyot" height="200" width="200" /></a>
-  <a href="" target="_blank"><img align="center" src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" alt="jyot" height="200" width="200" /></a>
-</p>
-<!--
-  <p align="center">
-  <img  align=top flex-grow=1 src="https://leetcard.jacoblin.cool/0dayhunter?theme=dark&font=Nunito&ext=heatmap" />  
-</p> -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1117,100:00ff41&height=180&section=header&text=0dayhunter&fontColor=00ff41&fontSize=70&fontAlignY=35&desc=not_stoppable&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
-## Hey there 👋,
-I love to learn about building and finding security flaws in Web and Mobile Applications.Cloud Infra is also a great area where I'm currently understanding how things work and how security issues can arise if not handled proprely.I also do bug bounties sometimes which helps to test real world systems and applications on how they are designed & built and produce serious impactful issues. I have been also doing CTF's with my team. SecureCrew
+<a href="https://github.com/0dayhunter">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=800&color=00FF41&center=true&vCenter=true&width=700&lines=root%40securecrew%3A~%23+whoami;Security+Researcher+%7C+Web+%26+Mobile+AppSec;Bug+Bounty+Hunter+%7C+CTF+Player;Cloud+Infra+Security+%E2%80%94+always+learning" alt="typing" />
+</a>
 
-## Sponsor: https://github.com/sponsors/0dayhunter
+<br/>
 
-<div align="center"> 
-  
-<h2> 0dayhunter's Contributions </h2>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg" />
-</div>  
+<img src="https://komarev.com/ghpvc/?username=0dayhunter&style=for-the-badge&color=00ff41&label=VISITORS" alt="visitors"/>
+<a href="https://github.com/sponsors/0dayhunter"><img src="https://img.shields.io/badge/SPONSOR-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="sponsor"/></a>
+<img src="https://img.shields.io/github/followers/0dayhunter?style=for-the-badge&color=00ff41&labelColor=0d1117&logo=github" alt="followers"/>
 
-
-
-### ⚙️ &nbsp; Tech Stack :
+</div>
 
 ---
 
-<p align="center">
+```console
+0dayhunter@securecrew:~$ cat ./about_me.txt
 
-   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="SCSS" src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
-  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img alt="Chakra UI" src="https://img.shields.io/badge/Chakra--UI-319795?style=for-the-badge&logo=chakra-ui&logoColor=white" />
-  <img alt="Material UI" src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
-   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="Redux" src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img alt="Mongoose" src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
-    <img alt="SQL" src="https://img.shields.io/badge/SQL-003366?style=for-the-badge&logo=sql&logoColor=white" />
-   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-   <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" />
-  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img alt="Canva" src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-<img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-<img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-<img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-FFAC45?style=for-the-badge&logo=openai&logoColor=white" />
-</p><br>
+┌─[ IDENTITY ]────────────────────────────────────────────────┐
+│  handle    : 0dayhunter                                     │
+│  alias     : not_stoppable                                  │
+│  crew      : SecureCrew                                     │
+│  focus     : Web AppSec · Mobile AppSec · Cloud Security    │
+│  mode      : break it → understand it → report it → fix it  │
+└─────────────────────────────────────────────────────────────┘
+
+[*] I love learning how things are built — and where those builds break.
+[*] Web & mobile application security is home turf.
+[*] Cloud infra is my current rabbit hole: how it works, and how it
+    goes wrong when it isn't handled properly.
+[*] Bug bounties keep me honest against real-world systems and
+    produce impactful, high-signal findings.
+[*] CTFs with the crew keep the reflexes sharp.
+
+0dayhunter@securecrew:~$ _
+```
+
+---
+
+<div align="center">
+
+### `[ ⚔️ ARSENAL ]`
+
+<img src="https://skillicons.dev/icons?i=kali,linux,bash,python,js,ts,java,c,nodejs,express,mongodb,postgres,docker,kubernetes,aws,git,github,postman,vscode,figma&theme=dark&perline=10" />
+
+<br/><br/>
+
+**`offensive`**
+
+<img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white"/>
+<img alt="Nmap" src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnometerminal&logoColor=white"/>
+<img alt="Frida" src="https://img.shields.io/badge/Frida-FF6F00?style=for-the-badge&logo=android&logoColor=white"/>
+<img alt="Ghidra" src="https://img.shields.io/badge/Ghidra-B22222?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+<img alt="Metasploit" src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
+
+**`platforms`**
+
+<img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white"/>
+<img alt="Bugcrowd" src="https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white"/>
+<img alt="Hack The Box" src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+<img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=88cc14"/>
+<img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `[ 📊 TELEMETRY ]`
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=0dayhunter&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&include_all_commits=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0dayhunter&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&langs_count=8" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=0dayhunter&theme=highcontrast&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c9d1d9&dates=8b949e" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=0dayhunter&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `[ 🐍 PROCESS: contribution_eater ]`
+
+<img alt="snake eating my contributions" src="https://raw.githubusercontent.com/0dayhunter/0dayhunter/output/github-contribution-grid-snake-dark.svg" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `[ 🏅 LEETCODE ]`
+
+<img src="https://leetcard.jacoblin.cool/0dayhunter?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+
+<br/>
+
+<img src="https://leetcode.com/static/images/badges/2024/gif/2024-02.gif" height="110" alt="LeetCode Feb 2024 badge"/>
+<img src="https://leetcode.com/static/images/badges/2024/gif/2024-03.gif" height="110" alt="LeetCode Mar 2024 badge"/>
+<img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" height="110" alt="LeetCode 200 days badge"/>
+<img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" height="110" alt="LeetCode 100 days badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `[ 📡 ESTABLISH CONNECTION ]`
+
+<a href="https://twitter.com/0dayhunter"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="https://linkedin.com/in/0dayhunter"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://hackerone.com/0dayhunter"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white"/></a>
+<a href="https://github.com/sponsors/0dayhunter"><img src="https://img.shields.io/badge/Sponsor_me-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white"/></a>
+
+<br/><br/>
+
+```
+"Security is a process, not a product."
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:0d1117,100:000000&height=120&section=footer" width="100%"/>
+
+</div>
